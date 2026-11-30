@@ -7,27 +7,28 @@ $(document).ready(function () {
     localStorage.setItem("lang", "en");
   }
 
-  if (lang === "fa") {
-    document.getElementById("content_wrapper").classList.add("rtl_wrapper");
-    if (
-      document.getElementById("languageIcon") &&
-      document.getElementById("languageText")
-    ) {
-      document.getElementById("languageIcon").src =
-        "../assets/images/icons/en.png";
-      document.getElementById("languageText").innerText = "EN";
-    }
-  } else {
-    document.getElementById("content_wrapper").classList.add("ltr_wrapper");
-    if (
-      document.getElementById("languageIcon") &&
-      document.getElementById("languageText")
-    ) {
-      document.getElementById("languageIcon").src =
-        "../assets/images/icons/ir.png";
-      document.getElementById("languageText").innerText = "FA";
-    }
-  }
+  // Language Icon (disabled below) 
+  // if (lang === "fa") {
+  //   document.getElementById("content_wrapper").classList.add("rtl_wrapper");
+  //   if (
+  //     document.getElementById("languageIcon") &&
+  //     document.getElementById("languageText")
+  //   ) {
+  //     document.getElementById("languageIcon").src =
+  //       "../assets/images/icons/en.png";
+  //     document.getElementById("languageText").innerText = "EN";
+  //   }
+  // } else {
+  //   document.getElementById("content_wrapper").classList.add("ltr_wrapper");
+  //   if (
+  //     document.getElementById("languageIcon") &&
+  //     document.getElementById("languageText")
+  //   ) {
+  //     document.getElementById("languageIcon").src =
+  //       "../assets/images/icons/ir.png";
+  //     document.getElementById("languageText").innerText = "FA";
+  //   }
+  // }
 
   // Home page data
   const home_data = {
