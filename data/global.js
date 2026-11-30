@@ -8,7 +8,6 @@ const navbarLinks = {
 
 const globalData = {
   image: "../files/profile.jpg",
-  resume: "../files/resume.pdf",
   googleScholarTitle: "Google Scholar title",
   googleScholar: "https://scholar.google.com/citations?user=EYlR0M8AAAAJ",
   linkedinTitle: "Linkedin Username",
