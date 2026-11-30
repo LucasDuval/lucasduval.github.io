@@ -15,5 +15,5 @@ const globalData = {
   githubTitle: "Github Username",
   github: "https://github.com/LucasDuval",
   orcidTitle: "Orcid Username",
-  orcid: "https://orcid.com/0009-0008-5749-4415",
+  orcid: "https://orcid.org/0009-0008-5749-4415",
 };
