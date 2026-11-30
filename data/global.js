@@ -10,7 +10,7 @@ const globalData = {
   image: "../files/profile.jpg",
   resume: "../files/resume.pdf",
   googleScholarTitle: "Google Scholar title",
-  googleScholar: "@EYlR0M8AAAAJ",
+  googleScholar: "https://scholar.google.com/citations?user=EYlR0M8AAAAJ",
   linkedinTitle: "Linkedin Username",
   linkedin: "https://www.linkedin.com/in/lucasduval1/",
   githubTitle: "Github Username",
