@@ -1,6 +1,6 @@
 // ---------- Navbar titles
 const enNavbarData = {
-  title: " Your name ",
+  title: " Lucas DUVAL ",
   Home: "Home",
   publications: "publications",
   Research: "Research",
@@ -10,8 +10,8 @@ const enNavbarData = {
 
 // ---------- Home page data
 const enHomePageData = {
-  name: " Your name ",
-  jobTitle: " Job title ",
+  name: " Lucas DUVAL ",
+  jobTitle: " PhD Student ",
   home_title: "About me",
   home_content: `
   <div>
