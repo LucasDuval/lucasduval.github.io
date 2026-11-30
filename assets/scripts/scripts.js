@@ -35,19 +35,10 @@ $(document).ready(function () {
     image: globalData.image,
     links: [
       {
-        name: `mailto:${globalData.email}`,
-        active: globalData.email ? true : false,
-        img: "../assets/images/icons/mail.png",
-      },
-      {
-        name: globalData.whatsapp,
-        active: globalData.whatsapp ? true : false,
-        img: "../assets/images/icons/whatsapp.png",
-      },
-      {
-        name: globalData.twitter,
-        active: globalData.twitter ? true : false,
-        img: "../assets/images/icons/twitter.png",
+        name: globalData.scholar,
+        active: globalData.scholar ? true : false,
+        url: "/",
+        img: "../assets/images/icons/scholar.png",
       },
       {
         name: globalData.linkedin,
@@ -65,6 +56,12 @@ $(document).ready(function () {
         active: globalData.resume ? true : false,
         url: "/",
         img: "../assets/images/icons/resume.png",
+      },
+      {
+        name: globalData.orcid,
+        active: globalData.orcid ? true : false,
+        url: "/",
+        img: "../assets/images/icons/orcid.png",
       },
     ],
   };
