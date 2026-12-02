@@ -38,7 +38,7 @@ $(document).ready(function () {
         name: globalData.scholar,
         active: globalData.scholar ? true : false,
         url: "/",
-        img: "../assets/images/icons/scholar.png",
+        img: "../assets/images/icons/google-scholar.png",
       },
       {
         name: globalData.linkedin,
