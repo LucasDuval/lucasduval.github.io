@@ -55,12 +55,14 @@
   justify-content: space-between;
 }
 
+.title:first-child {
+  margin-top: 2rem;
+}
 .title {
   font-size: 1.3rem !important;
   font-weight: bold;
   position: relative;
   margin-bottom: 1rem !important;
-  margin-top: 2rem;
 }
 
 /* --------- LTR styles --------- */
@@ -70,6 +72,7 @@
   display: flex;
   align-items: center;
   min-height: 90vh;
+  font-size: 0.9rem;
 }
 
 .main_header_info {
