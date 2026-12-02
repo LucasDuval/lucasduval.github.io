@@ -15,17 +15,23 @@ const enHomePageData = {
   home_title: "About me",
   home_content: `
   <div>
-    <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.
-      ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
-      Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    <p> I am currently a PhD candidate, conducted through a collaboration between bioMérieux, the Institut Pasteur, 
+    and the Hospices Civils de Lyon. My work lies at the intersection of machine learning, electronic health records,
+    and critical care medicine.
+    </p>
+    <h2 class='title'> Background </h2>
+    <p>I began my academic journey in computer science with a 2-year university degree in Computer Science. 
+    While I enjoyed the technical aspects of the field, I was looking for opportunities to apply these skills to problems 
+    with a more direct impact on society.</p>
+    <p>This led me to transition toward healthcare and life sciences through a bachelor's year in Health Information Systems,
+    before pursuing an master of engineering degree at INSA Lyon in Biosciences, with a specialization in Bioinformatics and Modeling.
     </p>
     <h2 class='title'> Main works </h2>
-    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Egestas purus viverra accumsan in nisl nisi. Arcu cursus vitae congue mauris rhoncus aenean vel elit scelerisque. In egestas erat imperdiet sed euismod nisi porta lorem mollis. Morbi tristique senectus et netus. Mattis pellentesque id nibh  </p>
-    <ul>
-      <li> Heuristics</li>
-      <li> Policy planning </li>
-      <li> Flexiblity to details </li>
-    </ul>
+    <p>My research focuses on the use of deep learning to study and model complex biological and clinical systems, particularly through large-scale electronic health record (EHR) data. 
+    I am especially interested in developing predictive models for adverse clinical events in intensive care and understanding how patient trajectories can be represented from heterogeneous, irregularly sampled medical data.
+    </p>
+    <p>My main areas of interest include representation learning, natural language processing, and, more recently, self-supervised learning methods for leveraging large amounts of unlabeled clinical data. </p>
+    <p>Alongside my research, I maintain MIMICWizard, an open-source dashboard designed to facilitate the exploration of the MIMIC-IV critical care database, making large-scale ICU data more accessible to clinicians and researchers.</p>
   </div>
   `,
 };
